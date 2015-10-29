@@ -1,1 +1,1 @@
-implement SegmentDataManager
+implement [SegmentDataManager](SegmentDataManager)
